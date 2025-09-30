@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+body{
+    background-color: rgb(173, 195, 214);
+    display: grid;
+    place-items: center;
+    height: 100vh;
+}
+.cuadrito {
+    width: 50px;
+    height: 50px;
+    border: 1px solid blueviolet;
+    border-radius: 10px; 
+    cursor: pointer;
+}
+.cuadrito:hover, .cuadrito:active {
+    transform: scale(1.1);
+}
+.contenedor {
+
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    gap: 4px;
+    
+}
+.rojo {
+    background-color: rgb(247, 41, 41);
+}
+.amarillo {
+    background-color: rgb(255, 255, 85);
+}
+.verde {
+    background-color: rgb(66, 187, 66);
+}
+.azul {
+    background-color: rgb(73, 73, 255);
+}
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <div class="cuadrito rojo" onclick="alert('oprimiste el boton rojo w')">
+        
+
+        </div>
+        <div class="cuadrito amarillo" onclick="alert('oprimiste el boton amarillo')">
+
+        </div>
+        <div class="cuadrito azul" onclick="alert('oprimiste el boton azul')">
+
+        </div>
+        <div class="cuadrito verde" onclick="alert('oprimiste el boton verde')">
+
+        </div>
+    </div>
+</body>
+</html>
